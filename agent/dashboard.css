@@ -118,3 +118,11 @@ summary { cursor: pointer; color: #c8ccd3; padding: 13px 20px; font-size: 13px; 
   .controls, .extension-main, .details-grid { grid-template-columns: 1fr; }
   .decision { border-left: 0; border-top: 1px solid var(--line); padding: 16px 0 0; }
 }
+
+.usage-panel { margin: 22px 0; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
+.usage-panel summary { cursor: pointer; font-weight: 800; }
+.usage-panel p, .usage-list span { color: var(--muted); font-size: 13px; }
+#usagePairForm { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+#usageExtension { width: min(100%, 430px); border: 1px solid var(--line); border-radius: 9px; background: var(--panel-2); color: var(--text); padding: 10px; }
+.usage-list { padding: 0; list-style: none; }
+.usage-list li { border-top: 1px solid var(--line); padding: 10px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
