@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Xtension Copy Demo",
+  "version": "1.0.0",
+  "description": "Copies a short snippet and optionally reports two local usage events to Xtension.",
+  "permissions": [
+    "storage",
+    "clipboardWrite"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

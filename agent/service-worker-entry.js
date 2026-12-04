@@ -8,3 +8,6 @@ import "./background-version-history.js";
 import "./background-trial-context.js";
 import "./service-worker.js";
 import "./background-mcp-bridge.js";
+
+import { registerUsage } from "./usage.js";
+registerUsage(chrome);
