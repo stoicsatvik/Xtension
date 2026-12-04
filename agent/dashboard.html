@@ -30,6 +30,18 @@
       <section id="stats" class="stats"></section>
       <section id="cleanupImpact" class="cleanup-impact"></section>
 
+      <details class="usage-panel">
+        <summary>Extension usage · opt-in</summary>
+        <p>Counts are self-reported by paired extensions and stored on this device. Pair only a compatible extension you trust. “Usage not measured” does not mean unused.</p>
+        <form id="usagePairForm">
+          <label for="usageExtension">Extension to pair</label>
+          <select id="usageExtension"><option value="">Choose a compatible extension</option></select>
+          <button type="submit" class="secondary">Pair locally</button>
+        </form>
+        <p id="usageStatus" aria-live="polite"></p>
+        <ul id="usageList" class="usage-list"></ul>
+      </details>
+
       <section class="controls">
         <input id="searchInput" type="search" placeholder="Search extensions" />
         <select id="filterSelect" aria-label="Filter extensions">
@@ -77,6 +89,7 @@
       <section id="timeline" class="timeline"></section>
     </main>
     <script type="module" src="dashboard-v2.js"></script>
+    <script type="module" src="usage-panel.js"></script>
     <script type="module" src="dashboard-nav.js"></script>
     <script type="module" src="trial-cadence.js"></script>
     <script type="module" src="trial-context-widget.js"></script>
