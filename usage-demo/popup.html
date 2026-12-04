@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Xtension Copy Demo</title></head>
+<body>
+  <main>
+    <h1>Copy a snippet</h1>
+    <label for="snippet">Snippet</label>
+    <textarea id="snippet" rows="3" cols="36">Thanks! I’ll take a look.</textarea>
+    <button id="copy">Copy snippet</button>
+    <h2>Optional local reporting</h2>
+    <label for="agentId">Xtension Agent extension ID</label>
+    <input id="agentId" minlength="32" maxlength="32" size="32" autocomplete="off">
+    <button id="connect">Enable reporting</button>
+    <button id="disconnect">Stop reporting</button>
+    <p id="status" aria-live="polite"></p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
